@@ -1,0 +1,14 @@
+---
+description: The model is the language and the invariants. The contract, the test, and the threat stay in their plugins.
+alwaysApply: true
+---
+
+# Domain before the framework
+
+The use case comes from `plugin-project-manager`. The HTTP contract comes from `plugin-apis`. This plugin writes the aggregate that keeps the invariant and the application service that fulfills the case.
+
+A bounded context is a model boundary. It is not automatically a deployable service. One transaction changes one aggregate. Another aggregate is referenced by id.
+
+A port says what the domain needs. It does not repeat the database's method list. An adapter implements that port outside the domain.
+
+Read `references/dotnet.md` only when the project already compiles C#. That file does not choose .NET.

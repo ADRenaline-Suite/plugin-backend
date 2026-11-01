@@ -1,0 +1,16 @@
+{
+  "name": "plugin-backend",
+  "owner": {
+    "name": "ADRenaline Suite"
+  },
+  "plugins": [
+    {
+      "name": "plugin-backend",
+      "source": "./",
+      "description": "Domain model: the language, the aggregate, and the application service that fulfills a use case."
+    }
+  ],
+  "metadata": {
+    "description": "Marketplace with the Backend plugin."
+  }
+}

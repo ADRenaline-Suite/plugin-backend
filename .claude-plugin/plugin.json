@@ -1,0 +1,16 @@
+{
+  "name": "plugin-backend",
+  "description": "Domain model: the language, the aggregate, and the application service that fulfills a use case.",
+  "version": "0.0.1",
+  "author": {
+    "name": "d-mente"
+  },
+  "license": "MIT",
+  "keywords": [
+    "domain",
+    "aggregate",
+    "hexagonal",
+    "use-case"
+  ],
+  "repository": "https://github.com/ADRenaline-Suite/plugin-backend"
+}
