@@ -1,6 +1,6 @@
 ---
 name: back-help
-description: "ADRenaline. Help: catalog of plugin-backend (skills, rules, commands)."
+description: "ADRenaline. Help: catalog of plugin-backend (skills, rules, commands, agents)."
 ---
 
 # Help — ADRenaline Backend
@@ -33,6 +33,10 @@ Keep the section headings, in this order: Plugin, Commands, Skills, Rules, then 
 
 - [**output-folder**](https://github.com/ADRenaline-Suite/plugin-backend/blob/main/rules/output-folder.mdc) — Every file goes in `adrenaline/backend/` (or in `outputDirs["plugin-backend"]` of `.cursor/adrenaline.json`). The artifact follows the language of the request.
 - [**domain-before-framework**](https://github.com/ADRenaline-Suite/plugin-backend/blob/main/rules/domain-before-framework.mdc) — The model is the language and the invariants. The contract, the test, and the threat stay in their plugins.
+
+## Agents
+
+- [**plugin-backend**](https://github.com/ADRenaline-Suite/plugin-backend/blob/main/agents/plugin-backend.md) — Use when the request asks for the ubiquitous language, an aggregate, or the application service of a use case.
 
 ## Output
 

@@ -36,6 +36,8 @@ Portable, para cualquier agente que siga [Agent Skills](https://agentskills.io/s
 
 Cursor y Claude Code: los commands de arriba. En Cursor, `/back-language`. En Claude Code, `/plugin-backend:back-language`.
 
+- Un agente, `plugin-backend`. Sigue los skills de este plugin y dice cuándo pedir otro plugin. El método se queda en el skill.
+
 Solo Cursor: las rules `output-folder`, `domain-before-framework`. Claude Code no carga rules. Las mismas restricciones están en los skills.
 
 ## Instalar
