@@ -17,9 +17,13 @@ Source: Eric Evans, Domain-Driven Design (2003). Alistair Cockburn, Hexagonal ar
 
 1. Read only the reference this command names: [language](references/language.md), [aggregate](references/aggregate.md), or [application](references/application.md).
 2. When the project already has a `.csproj` or C# sources, also read [dotnet](references/dotnet.md) before writing code. Do not read it for any other language.
-3. The use case is an accepted file or the case stated this turn. Without it, write nothing.
+3. The use case is an accepted file, the case stated this turn, or one written this turn from the request and the code. Record a written one as assumed and continue.
 
 References: [language](references/language.md), [aggregate](references/aggregate.md), [application](references/application.md).
+
+## Finish the task
+
+Deliver what was asked. Fill missing facts from the project and this skill's practice. Do not invent wireframes, mocks, handoffs, use cases, copy files, or accessibility notes unless the person asked for them. Do not stop with only a Missing list.
 
 ## Delivery
 
@@ -31,14 +35,14 @@ When the person names one project, app, service, or domain, put that subject's f
 
 Write `ORIGIN.json` beside `STATUS.md` when the folder is created, and again only if it is missing or a field differs. Fields: `suite` `ADRenaline-Suite`, `plugin` `plugin-backend`, `repository` `https://github.com/ADRenaline-Suite/plugin-backend`, `convention` `adr-001`. It is not an `<NNN>` file and it has no row in `STATUS.md`.
 
-Do not invent a fact the person did not give. A required heading with no fact stays a gap and the file stays `proposed`. "None." fills a heading.
+Read the project first: code, rules, and accepted files. A fact the task needs and the project does not have is written in this turn from the request and this plugin's practice, recorded as assumed, and the work continues. A fact about code that was not read stays "not observed". A measurement nobody ran, a quote nobody said, a legal basis nobody gave, and the confirm phrase for a remote write stay blank. "None." fills a heading that does not apply.
 
 ## Done
 
 - [ ] Only the reference for this command was applied.
 - [ ] The output folder, the subject subfolder, `ORIGIN.json`, and `STATUS.md` match the delivery rules.
-- [ ] A missing required fact is a gap. The file stays `proposed`.
+- [ ] A missing input was created from the request and the practice, or left blank only when it cannot exist yet.
 
 ## Example
 
-A request that names the piece and its source writes one file. A request missing that source writes nothing and names the gap.
+A request that names the piece writes that piece. A missing input is created in this turn from the request and the practice. The task is not left unfinished.

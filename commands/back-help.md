@@ -31,12 +31,22 @@ Keep the section headings, in this order: Plugin, Commands, Skills, Rules, then 
 
 ## Rules
 
-- [**output-folder**](https://github.com/ADRenaline-Suite/plugin-backend/blob/main/rules/output-folder.mdc) — Every file goes in `adrenaline/backend/` (or in `outputDirs["plugin-backend"]` of `.cursor/adrenaline.json`). The artifact follows the language of the request.
-- [**domain-before-framework**](https://github.com/ADRenaline-Suite/plugin-backend/blob/main/rules/domain-before-framework.mdc) — The model is the language and the invariants. The contract, the test, and the threat stay in their plugins.
+
+- [**output-folder**](https://github.com/ADRenaline-Suite/plugin-backend/blob/main/rules/output-folder.mdc) — Agent decides. Every file goes in `adrenaline/backend/` (or outputDirs["plugin-backend"] in .cursor/adrenaline.json).
+- [**finish-the-task**](https://github.com/ADRenaline-Suite/plugin-backend/blob/main/rules/finish-the-task.mdc) — Agent decides. Finish the task. A missing input is created from the project and the practice. Plugins do not stop each other.
+
+- [**domain-before-framework**](https://github.com/ADRenaline-Suite/plugin-backend/blob/main/rules/domain-before-framework.mdc) — Agent decides. The model is the language and the invariants. The contract, the test, and the threat stay in their plugins.
 
 ## Agents
 
 - [**plugin-backend**](https://github.com/ADRenaline-Suite/plugin-backend/blob/main/agents/plugin-backend.md) — Use when the request asks for the ubiquitous language, an aggregate, or the application service of a use case.
+
+## Token budget
+
+- **FIXED-TAX** — This plugin: `0` tokens from `alwaysApply: true` rules (unless noted below). Suite target: under ~1500 tokens/turn across installed plugins. See `adrenaline/software-architect/012-adr-presupuesto-contexto-tokens.md`.
+- Rules listed above are **Agent decides** (`alwaysApply: false`) unless a line says **Always**.
+- **⚠️ HEAVY** — Prefer a dedicated chat for large references or multi-file design/architecture/context refreshes. Do not mix with unrelated implementation.
+- Skills and subagents do not inject their full body every turn; cost appears when they are used.
 
 ## Output
 
